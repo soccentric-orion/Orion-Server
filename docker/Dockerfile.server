@@ -59,8 +59,8 @@ RUN git clone --depth=1 --branch v1.9.3 \
 # Ubuntu 22.04's libgrpc++-dev ships shared libraries but no cmake config files
 # and no grpc_cpp_plugin binary.  We (a) install a hand-written cmake stub that
 # wraps the system libraries and (b) compile the plugin from the 1.30.2 source.
-COPY gRPCConfig.cmake        /usr/lib/x86_64-linux-gnu/cmake/grpc/gRPCConfig.cmake
-COPY gRPCConfigVersion.cmake /usr/lib/x86_64-linux-gnu/cmake/grpc/gRPCConfigVersion.cmake
+COPY docker/gRPCConfig.cmake        /usr/lib/x86_64-linux-gnu/cmake/grpc/gRPCConfig.cmake
+COPY docker/gRPCConfigVersion.cmake /usr/lib/x86_64-linux-gnu/cmake/grpc/gRPCConfigVersion.cmake
 RUN git clone --depth=1 --branch v1.30.2 \
         --filter=blob:none --sparse \
         https://github.com/grpc/grpc.git /tmp/grpc \
