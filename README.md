@@ -44,3 +44,12 @@ CMake presets, Docker Compose, a dev container, configuration examples, dependen
 make build          # docker-build-server (x86 production)
 make test           # ctest (unit label) inside the Docker build container
 ```
+
+## License
+
+Dual licensed.
+
+- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
+- **Production license:** for products that keep their source closed, contact info@soccentric.com.
+
+Third-party code in this repository keeps its own license.
